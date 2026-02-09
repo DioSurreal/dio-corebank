@@ -10,8 +10,15 @@ pub enum AccountStatus {
     Closed,
 }
 
-impl AccountStatus {
-    pub fn can_transact(&self) -> bool {
-        matches!(self, AccountStatus::Active)
+
+
+impl ToString for AccountStatus {
+     fn to_string(&self) -> String {
+        match self {
+            AccountStatus::Active => "Active".to_string(),
+            AccountStatus::Frozen => "Frozen".to_string(),
+            AccountStatus::Closed => "Closed".to_string(),
+           
+        }
     }
 }

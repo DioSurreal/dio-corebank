@@ -6,7 +6,7 @@ use crate::domain::entities::customer::CustomerEntity;
 
 #[async_trait]
 #[automock]
-pub trait TransactionRepository {
-    async fn add_customer(&self,customer:CustomerEntity) -> Result<()> ; 
+pub trait CustomerRepository {
+    async fn add_customer(&self,customer:CustomerEntity) -> Result<i64> ; 
 
 }

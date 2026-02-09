@@ -6,4 +6,12 @@ pub enum ClearingJobStatus {
     UNSUCCESSFUL,
 }
 
-
+impl ToString for ClearingJobStatus {
+     fn to_string(&self) -> String {
+        match self {
+            ClearingJobStatus::SUCCESSFUL => "SUCCESSFUL".to_string(),
+            ClearingJobStatus::UNSUCCESSFUL => "UNSUCCESSFUL".to_string(),
+           
+        }
+    }
+}
