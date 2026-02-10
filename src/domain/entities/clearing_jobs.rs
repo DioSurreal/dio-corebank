@@ -2,7 +2,7 @@ use chrono::NaiveDateTime;
 use diesel::prelude::*;
 use serde::{Deserialize, Serialize};
 
-use crate::{domain::value_objects::clearing_type::ClearingType, infrastructure::postgres::schema::clearing_jobs};
+use crate::{domain::value_objects::clearing_type::ClearingType};
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct ClearingJobEntity {

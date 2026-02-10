@@ -5,7 +5,7 @@ use axum::async_trait;
 use chrono::NaiveDateTime;
 use diesel::{insert_into, prelude::*};
 
-use crate::{domain::{entities::clearing_jobs::{AddClearingJobEntity, ClearingJobEntity}, repositories::clearing_jobs::ClearingJobRepository}, infrastructure::postgres::{postgres_connector::PgPoolSquad, schema::clearing_jobs}};
+use crate::{domain::{entities::clearing_jobs::{AddClearingJobEntity}, repositories::clearing_jobs::ClearingJobRepository}, infrastructure::postgres::{postgres_connector::PgPoolSquad, schema::clearing_jobs}};
 
 pub struct ClearingJobPostgres {
     db_pool: Arc<PgPoolSquad>,

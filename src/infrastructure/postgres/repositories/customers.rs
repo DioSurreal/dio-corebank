@@ -6,7 +6,7 @@ use chrono::NaiveDateTime;
 use diesel::{insert_into, prelude::*};
 
 use crate::{
-    domain::{entities::customer::{self, CustomerEntity}, repositories::customers::CustomerRepository},
+    domain::{entities::customer::{CustomerEntity}, repositories::customers::CustomerRepository},
     infrastructure::postgres::{postgres_connector::PgPoolSquad, schema::customers},
 };
 

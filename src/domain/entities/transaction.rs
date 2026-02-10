@@ -1,7 +1,6 @@
 use chrono::NaiveDateTime;
 use diesel::prelude::*;
 use serde::{Deserialize, Serialize};
-use anyhow::Result;
 
 use crate::{domain::value_objects::{money_type::Money, transaction_status::TransactionStatus, transaction_type::TransactionType}, infrastructure::postgres::schema::transactions, };
 

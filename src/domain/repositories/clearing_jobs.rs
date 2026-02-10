@@ -2,7 +2,7 @@ use anyhow::Result;
 use axum::async_trait;
 use mockall::automock;
 
-use crate::domain::entities::{clearing_cheque_batches::ClearingChequeBatchEntity, clearing_jobs::{AddClearingJobEntity, ClearingJobEntity}, clearing_transactions_batches::ClearingTransactionBatchEntity};
+use crate::domain::entities::{ clearing_jobs::{AddClearingJobEntity}};
 
 #[async_trait]
 #[automock]

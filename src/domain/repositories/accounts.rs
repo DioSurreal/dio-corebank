@@ -3,7 +3,7 @@ use axum::async_trait;
 use bigdecimal::BigDecimal;
 use mockall::automock;
 
-use crate::domain::entities::{account::{AccountEntity, AddAccountEntity}, cheque_transaction::ChequeTransactionEntity};
+use crate::domain::entities::{account::{AccountEntity, AddAccountEntity}};
 
 #[async_trait]
 #[automock]
