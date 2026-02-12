@@ -4,15 +4,17 @@ use serde::{Deserialize, Serialize};
 
 #[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub enum TransactionStatus {
-    SUCCESSFUL,
-    UNSUCCESSFUL,
+    PENDING,
+    COMPLETED,
+    FAILED,
 }
 
 impl ToString for TransactionStatus {
      fn to_string(&self) -> String {
         match self {
-            TransactionStatus::SUCCESSFUL => "SUCCESSFUL".to_string(),
-            TransactionStatus::UNSUCCESSFUL => "UNSUCCESSFUL".to_string(),
+            TransactionStatus::PENDING => "PENDING".to_string(),
+            TransactionStatus::COMPLETED => "COMPLETED".to_string(),
+            TransactionStatus::FAILED => "FAILED".to_string(),
            
         }
     }
